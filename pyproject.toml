@@ -72,6 +72,7 @@ plugins = [
   #"nomad-filter-plugin @ git+https://github.com/ZBT-Tools/nomad-filter-plugin@b4c57f93651885843c42a2cafff0bbc5cba7a2e6",
   "nomad-measurements @ git+https://github.com/FAIRmat-NFDI/nomad-measurements@v1.3.8",
   "nomad-auto-xrd @ git+https://github.com/FAIRmat-NFDI/nomad-auto-xrd@v0.3.9",
+  "fairmat-readers-xrd == 0.2.0",
   "nomad-gui==2.0.1",
   "nomad-electrolysis-database @ git+https://github.com/ZBT-Tools/nomad-electrolysis-database.git",
 ]
