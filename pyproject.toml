@@ -21,7 +21,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { file = "LICENSE" }
 dependencies = [
-  "nomad-lab[infrastructure]==2.0.1",
+  "nomad-lab[infrastructure]==2.0.2",
   "setuptools==84.2.1",
   "fastapi==0.136.3",
   #"nomad-avl-fire-rdm @ git+https://github.com/ZBT-Tools/nomad-avl-fire-rdm.git@d7c2fcb58eb68aaf6437a67035fc45a935c64aa3",
@@ -72,14 +72,15 @@ plugins = [
   #"nomad-filter-plugin @ git+https://github.com/ZBT-Tools/nomad-filter-plugin@b4c57f93651885843c42a2cafff0bbc5cba7a2e6",
   "nomad-measurements @ git+https://github.com/FAIRmat-NFDI/nomad-measurements@v1.3.8",
   "nomad-auto-xrd @ git+https://github.com/FAIRmat-NFDI/nomad-auto-xrd@v0.3.9",
-  "nomad-gui==2.0.1",
+  "fairmat-readers-xrd == 0.2.0",
+  "nomad-gui==2.0.2",
   "nomad-electrolysis-database @ git+https://github.com/ZBT-Tools/nomad-electrolysis-database.git",
 ]
 jupyter = ["jupyter-events==0.12.1"]
 gpu-action = []
 cpu-action = []
 
-dev = ["nomad-lab[infrastructure, dev]==2.0.1"]
+dev = ["nomad-lab[infrastructure, dev]==2.0.2"]
 
 [tool.uv]
 extra-index-url = [
