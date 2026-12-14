@@ -1883,17 +1883,18 @@ wheels = [
 
 [[package]]
 name = "fairmat-readers-xrd"
-version = "0.0.10"
+version = "0.2.0"
 source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "pint", version = "0.25.3", source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }, marker = "python_full_version < '3.12'" },
     { name = "pint", version = "0.26.2", source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "pydantic" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/dd/cf/9570c4aa594f95f03d3528651a4dea5538bf83ada4ab9c34674de9a00c80/fairmat_readers_xrd-0.0.10.tar.gz", hash = "sha256:fa1153c5bce0ae72167335845350bfdfb1901ee33dadd9194332bd41b201905a", size = 6904602, upload-time = "2026-09-03T12:59:26Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e8/cc/71d91135006f2ac627bda13a6fe336f8d8f244da1c90e2c7741c4c3370a4/fairmat_readers_xrd-0.2.0.tar.gz", hash = "sha256:4864ee7e597770f664adae72fac3e93b9f4aef120f3f5fbd5a69680e85306af0", size = 6907106, upload-time = "2026-11-12T09:44:14.827Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ab/59/4d4e892ebbd797a70b967b700dcce99c523f50c64180d03e18008e2d664b/fairmat_readers_xrd-0.0.10-py3-none-any.whl", hash = "sha256:33abf807faf83c99f27682e3df1344dfb37fecda68b25973438f6be5ac4b1591", size = 28738, upload-time = "2026-09-03T12:59:24.396Z" },
+    { url = "https://files.pythonhosted.org/packages/da/7d/64c8a33bb820f3264a99cd3321f61cdd341d47813f445e307a678ea82739/fairmat_readers_xrd-0.2.0-py3-none-any.whl", hash = "sha256:34f739bb4955fe87fb8033012acff9c627f6b2c008c80a8ba02b44deb577da0c", size = 30422, upload-time = "2026-11-12T09:44:13.602Z" },
 ]
 
 [[package]]
@@ -4846,6 +4847,7 @@ jupyter = [
     { name = "jupyter-events" },
 ]
 plugins = [
+    { name = "fairmat-readers-xrd" },
     { name = "nomad-aitoolkit" },
     { name = "nomad-auto-xrd" },
     { name = "nomad-electrolysis-database" },
@@ -4861,6 +4863,7 @@ plugins = [
 
 [package.metadata]
 requires-dist = [
+    { name = "fairmat-readers-xrd", marker = "extra == 'plugins'", specifier = "==0.2.0" },
     { name = "fastapi", specifier = "==0.136.3" },
     { name = "jupyter-events", marker = "extra == 'jupyter'", specifier = "==0.12.1" },
     { name = "lxml", specifier = "==6.1.3" },
