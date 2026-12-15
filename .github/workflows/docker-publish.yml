@@ -52,15 +52,10 @@ jobs:
           python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Update lock file
-        env:
-          BUILD_BRANCH: ${{ github.head_ref || github.ref_name }}
         run: |
-          if [[ "$BUILD_BRANCH" == "for_plugin_test" ]]; then
-            uv lock --upgrade-package pynxtools-xrm
-            uv lock --upgrade-package nomad-electrolysis-database
-          else
-            uv lock
-          fi
+          uv lock --upgrade-package pynxtools-xrm
+          uv lock --upgrade-package nomad-electrolysis-database
+      
 
       # Commits any changes made to the lockfile
       - name: Commit lock file changes
