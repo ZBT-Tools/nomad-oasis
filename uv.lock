@@ -6886,8 +6886,8 @@ wheels = [
 
 [[package]]
 name = "pynxtools-xrm"
-version = "0.0.post1.dev25+g25aa3fbe0"
-source = { git = "https://github.com/ZBT-Tools/pynxtools-xrm#25aa3fbe0dcae7c9a57386cf639afda91a2b205f" }
+version = "0.0.post1.dev26+gd5a2b4680"
+source = { git = "https://github.com/ZBT-Tools/pynxtools-xrm#d5a2b4680e55d7b3fa2798a2a39f26733a725c4d" }
 dependencies = [
     { name = "h5py" },
     { name = "numpy" },
