@@ -53,8 +53,9 @@ jobs:
 
       - name: Update lock file
         run: |
-          uv lock --upgrade-package pynxtools-xrm
-          uv lock --upgrade-package nomad-electrolysis-database
+          uv lock \
+            --upgrade-package pynxtools-xrm \
+            --upgrade-package nomad-electrolysis-database
       
 
       # Commits any changes made to the lockfile
